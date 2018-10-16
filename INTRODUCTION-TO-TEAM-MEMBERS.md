@@ -1,7 +1,7 @@
 Welcome to the 2018-2-OSS-L2 wiki!
 
 
-Name: Hyeon.Cheol Yun
+Name: Hyeon.Cheol Yun</b>
 Mail: hotgake@gmail.com
 
 Name: 강남구
