@@ -1,3 +1,13 @@
+2018/11/13실습 wordpress
+
+http://54.180.26.245/wordpress/index.php/2018/11/13/2018-2-oss-l2/ 
+문제점: 우분투에는 yum이 제대로 안 됨.
+문제점: apt 에서는 httpd 가 그대로 설치가 안 됨.
+AWS시간때문에 인스턴트 꺼둠.
+*** 
+
+
+
 Welcome to the 2018-2-OSS-L2 wiki!
 
 ***
