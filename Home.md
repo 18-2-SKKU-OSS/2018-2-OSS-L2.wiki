@@ -1,3 +1,7 @@
+2018//11/20실습 team-project
+
+https://github.com/AvijitGhosh82/material-chess-android
+
 2018/11/13실습 wordpress
 
 http://54.180.26.245/wordpress/index.php/2018/11/13/2018-2-oss-l2/ 
