@@ -1,8 +1,10 @@
-2018/11/20실습 team-project
+2018/11/26 미팅
+
+2018/11/20 실습 team-project
 
 https://github.com/AvijitGhosh82/material-chess-android
 
-2018/11/13실습 wordpress
+2018/11/13 실습 wordpress
 
 http://54.180.26.245/wordpress/index.php/2018/11/13/2018-2-oss-l2/ 
 문제점: 우분투에는 yum이 제대로 안 됨.
