@@ -22,6 +22,7 @@ Welcome to the 2018-2-OSS-L2 wiki!
 
 * Name: Hyeon.Cheol Yun
 - Mail: hotgake@gmail.com
+- ID : HyeonCheol Yun
 + SID: 2015314758
 
 
