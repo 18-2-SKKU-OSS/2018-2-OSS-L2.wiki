@@ -56,9 +56,9 @@ Welcome to the 2018-2-OSS-L2 wiki!
 ***
 
 
-* Name: 강지수
+* Name: Jisu Kang
 * Mail: kangjisu0403@gmail.com
-* ID : Jisu Kang skkusosc
+* ID : Knowater
 * SID: 2017313101
 
 
