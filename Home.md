@@ -30,32 +30,36 @@ Welcome to the 2018-2-OSS-L2 wiki!
 
 
 * Name: 강남구
-- Mail: skarn2158@naver.com
-+ SID: 2017311512
+* Mail: skarn2158@naver.com
+* ID : Nam-gu
+* SID: 2017311512
 
 
 ***
 
 
 * Name: 이현빈
-- Mail: bigpig93@naver.com
-+ SID: 2014315355
+* Mail: bigpig93@naver.com
+* ID : hyunbeen
+* SID: 2014315355
 
 
 ***
 
 
 * Name: 박결
-- Mail: parkg17@naver.com
-+ SID: 2017312665
+* Mail: parkg17@naver.com
+* ID : parkg17
+* SID: 2017312665
 
 
 ***
 
 
 * Name: 강지수
-- Mail: kangjisu0403@gmail.com
-+ SID: 2017313101
+* Mail: kangjisu0403@gmail.com
+* ID : Jisu Kang skkusosc
+* SID: 2017313101
 
 
 ***
