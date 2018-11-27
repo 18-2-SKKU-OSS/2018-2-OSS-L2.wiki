@@ -49,7 +49,7 @@
 
 2018/11/20 실습 team-project
 https://github.com/AvijitGhosh82/material-chess-android
-***
+
 
 ***
 2018/11/13 실습 wordpress
