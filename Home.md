@@ -1,4 +1,4 @@
-2018//11/20실습 team-project
+2018/11/20실습 team-project
 
 https://github.com/AvijitGhosh82/material-chess-android
 
