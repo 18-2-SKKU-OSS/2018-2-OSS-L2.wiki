@@ -61,7 +61,51 @@ Github Page
 
 
 ## 2018/11/20 실습 team-project
+- 소개
+
+안드로이드 기반 체스 게임
+
+An extension of the Dark Knight and Stockfish open source projects, I developed this as a hobby project last winter. I'm looking for a co-developer to help me maintain this project.
+
 https://github.com/AvijitGhosh82/material-chess-android
+
+
+- 활동 방법 
+
+1. 버그 제보 및 수정
+2. 문서 강화
+3. UI  개선
+4. 멀티플레이 기능 등
+
+
+- 활동 계획
+
+Contribution guide
+
+#### How to contribute
+1. Open up Android Studio
+2. Select new project from Version Control
+3. Add the github repo link for this project
+4. Make a branch and get started on the issues, or make your own if you find bugs. Do not send pull requests from master.
+
+
+
+- 팀원 개인별 역할 및 활동
+
+1. 영어-> 한국말로 번역, 체스 장기말 잡을때 이펙트 추가
+
+2. 영어-> 한국말로 번역, 체스말 기능 및 디자인 추가
+
+3. 영어-> 한국말로 번역, Score 기능 추가 및 최적화
+
+4. 주석 달기, 체스 플레이시 힌트 기능 추가
+
+5. 주석 달기, 이겼을 때 이펙트 기능 추가
+
+
+- 활동 시 이슈내용 및 고려사항
+주제선정에 어려움이 따랐음. 접근하기 쉬운 프로젝트를 찾았을 때, 이미 기여를 받지 않는 프로젝트였거나 혹은 현재 기술로 접근하기 몹시 어려운 주제들이었음.
+팀원 모두가 사용할 수 있는 언어를 고려해야함 - C++/Java 등으로 결정되었음. 프로젝트의 기여방식에 대해 고려를 해야함.
 
 
 ***
