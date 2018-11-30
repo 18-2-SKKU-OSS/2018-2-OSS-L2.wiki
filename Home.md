@@ -7,7 +7,6 @@
 ### 커뮤니티 활동 계획 대비 진행사항 정리
 - 프로젝트 선정 완료하였음.
 - 프로젝트 관리자와 컨택하였음.
-![](https://screenshots.firefox.com/hQmebtjoDW5BZyNv/mail.google.com)
 - 프로젝트 관리자로부터 구체적인 기여 방안을 제안받음.
 
 ### 지난 일주일간 팀 활동내용
