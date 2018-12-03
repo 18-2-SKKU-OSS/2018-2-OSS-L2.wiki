@@ -1,6 +1,6 @@
 
 ## 2018/11/27 실습
-
+![Screenshot](http://i.imgur.com/iy1zEtP.png)
 ### Github Page
 - https://18-2-skku-oss.github.io/2018-2-O참고 : SS-L2/
 
