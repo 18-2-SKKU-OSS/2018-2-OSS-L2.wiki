@@ -94,8 +94,6 @@ https://github.com/AvijitGhosh82/material-chess-android
 
 - 활동 계획
 
-Contribution guide
-
 #### How to contribute
 1. Open up Android Studio
 2. Select new project from Version Control
@@ -106,15 +104,15 @@ Contribution guide
 
 - 팀원 개인별 역할 및 활동
 
-1. 영어-> 한국말로 번역, 체스 장기말 잡을때 이펙트 추가
+1. 윤현철 - 영어-> 한국말로 번역, 체스 장기말 잡을때 이펙트 추가
 
-2. 영어-> 한국말로 번역, 체스말 기능 및 디자인 추가
+2. 강남구 - 영어-> 한국말로 번역, 체스말 기능 및 디자인 추가
 
-3. 영어-> 한국말로 번역, Score 기능 추가 및 최적화
+3. 강지수 - 영어-> 한국말로 번역, Score 기능 추가 및 최적화
 
-4. 주석 달기, 체스 플레이시 힌트 기능 추가
+4. 박결 - 주석 달기, 체스 플레이시 힌트 기능 추가
 
-5. 주석 달기, 이겼을 때 이펙트 기능 추가
+5. 이현빈 - 주석 달기, 이겼을 때 이펙트 기능 추가
 
 
 - 활동 시 이슈내용 및 고려사항
