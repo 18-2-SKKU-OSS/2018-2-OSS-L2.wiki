@@ -4,9 +4,13 @@
 * 총체적인 점검  
 * 발표자선정 및 발표자료 정리 
 * 메인 프로젝트 관리자에게 pull request를 보내지 말라고 해서 파일을 첨부하여 전송시도 
+
 ![Screenshot](https://i.imgur.com/hUVNnL5.png)
-pull request를 보내라는 메세지를 받았지만 보내려고 시도해봤지만 권한이 거부 되었다
+
+pull request를 보내라는 메세지를 받았지만 보내려고 시도해봤지만 권한이 거부 되었다.
+
 ![Screenshot](https://i.imgur.com/73sngpt.png)
+
 contributor로 등록되있지 않아 생긴 오류인듯 하다. 시간이 부족하여 contributor로 등록하여 pull request를 날리진 못하였다.
 
 * 문제점 - project 칸과 issue 칸의 사용법 미흡
