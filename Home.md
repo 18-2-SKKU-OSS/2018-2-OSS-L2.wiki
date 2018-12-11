@@ -34,7 +34,7 @@ contributor로 등록되있지 않아 생긴 오류인듯 하다. 시간이 부�
 ## 2018/11/27 실습
 
 ### Github Page
-- https://18-2-skku-oss.github.io/2018-2-O참고 : SS-L2/
+- https://18-2-skku-oss.github.io/2018-2-O 참고 : SS-L2/
 
 ### 커뮤니티 활동 계획 대비 진행사항 정리
 - 프로젝트 선정 완료하였음.
