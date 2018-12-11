@@ -156,49 +156,43 @@ AWS시간때문에 인스턴트 꺼둠.
 
 Welcome to the 2018-2-OSS-L2 wiki!
 
+## 팀/팀원 소개 및 활동 정리
 ***
 
-* Name: Hyeon.Cheol Yun
+* Name: **윤현철**(Yoon Hyun Chul)
 * Mail: hotgake@gmail.com
 * ID : hotgake
 * SID: 2015314758
-
+* Project 관리, Code 관리 , 번역작업 및 주석관리, 문서작업
 
 ***
 
-
-* Name: 강남구
+* Name: **강남구**(Kang Nam Gu)
 * Mail: skarn2158@naver.com
 * ID : Nam-gu
 * SID: 2017311512
-
+* Wiki 관리, Code 관리, 번역작업 및 주석관리, 문서작업
 
 ***
-
-
-* Name: 이현빈
+* Name: **이현빈**(Lee Hyun Been)
 * Mail: bigpig93@naver.com
 * ID : hyunbeen
 * SID: 2014315355
 * 개인 깃허브 홈페이지: https://hyunbeen.github.io
-
+* Issue 관리, Code 관리, 번역작업 및 주석관리, 문서작업
 
 ***
-
-
-* Name: 박결
+* Name: **박결**(Park Gyeol)
 * Mail: parkg17@naver.com
 * ID : parkg17
 * SID: 2017312665
-
+* Issue 관리, Code 관리 ,번역작업 및 주석관리, 문서작업
 
 ***
-
-
-* Name: Jisu Kang
+* Name: **강지수**(Kang Ji Su)
 * Mail: kangjisu0403@gmail.com
 * ID : Knowater
 * SID: 2017313101
-
+* Wiki 관리, Code 관리, 번역작업 및 주석관리, 문서작업
 
 ***
