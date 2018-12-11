@@ -163,7 +163,7 @@ Welcome to the 2018-2-OSS-L2 wiki!
 * Mail: hotgake@gmail.com
 * ID : hotgake
 * SID: 2015314758
-* Project 관리, Code 관리 , 번역작업 및 주석관리, 문서작업
+* Project 관리, Code 관리 (버그 찾기 및 수정), 번역작업 및 주석관리(game logic), 문서작업
 
 ***
 
@@ -171,7 +171,7 @@ Welcome to the 2018-2-OSS-L2 wiki!
 * Mail: skarn2158@naver.com
 * ID : Nam-gu
 * SID: 2017311512
-* Wiki 관리, Code 관리, 번역작업 및 주석관리, 문서작업
+* Wiki 관리, Code 관리(버그 찾기 및 수정), 번역작업 및 주석관리(blue tooth , engine), 문서작업
 
 ***
 * Name: **이현빈**(Lee Hyun Been)
@@ -179,20 +179,20 @@ Welcome to the 2018-2-OSS-L2 wiki!
 * ID : hyunbeen
 * SID: 2014315355
 * 개인 깃허브 홈페이지(개인활동 정리): https://hyunbeen.github.io
-* Issue 관리, Code 관리, 번역작업 및 주석관리, 문서작업
+* Issue 관리, Code 관리(버그 찾기 및 수정), 번역작업 및 주석관리(game logic), 문서작업
 
 ***
 * Name: **박결**(Park Gyeol)
 * Mail: parkg17@naver.com
 * ID : parkg17
 * SID: 2017312665
-* Issue 관리, Code 관리 ,번역작업 및 주석관리, 문서작업
+* Issue 관리, Code 관리(버그 찾기 및 수정) ,번역작업 및 주석관리(그외 파일), 문서작업
 
 ***
 * Name: **강지수**(Kang Ji Su)
 * Mail: kangjisu0403@gmail.com
 * ID : Knowater
 * SID: 2017313101
-* Wiki 관리, Code 관리, 번역작업 및 주석관리, 문서작업
+* Wiki 관리, Code 관리(버그 찾기 및 수정), 번역작업 및 주석관리(그외 파일), 문서작업
 
 ***
